@@ -1,4 +1,4 @@
-# hi, i'm ahmet 🐻
+# hi 🐻
 
 - ee & cs at berkeley.
 - python, java, sql, and gleam.
