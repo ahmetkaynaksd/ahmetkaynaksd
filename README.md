@@ -1,3 +1,3 @@
 - ee & cs at berkeley.
 - python, java, sql, and gleam.
-- computer architecture, embedded systems, and signals and systems.
+- computer architecture, signals and systems.
